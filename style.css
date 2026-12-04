@@ -309,3 +309,9 @@ mark { background: #fff1c7; color: var(--ink); padding: 0 4px; border-radius: 4p
 .hero-photo img { aspect-ratio: auto; object-fit: contain; height: auto; }
 @media (min-width: 900px) { .hero-grid { grid-template-columns: 1fr 380px; } }
 @media (max-width: 899px) { .hero-photo { max-width: 340px; } }
+
+.table-wrap { overflow-x: auto; margin: 12px 0 18px; }
+.table-wrap table { border-collapse: collapse; min-width: 760px; width: 100%; font-size: 15px; line-height: 1.5; }
+.table-wrap th, .table-wrap td { border: 1px solid var(--line); padding: 10px 12px; text-align: left; vertical-align: top; }
+.table-wrap th { background: var(--band); font-weight: 600; }
+.blank { display: inline-block; min-width: 180px; border-bottom: 1px solid var(--muted); }
